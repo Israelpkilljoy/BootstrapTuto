@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutorial Bootstrap - Buttons</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="m-0 p-0">
+
+<div class="container-fluid p-0">
+
+  <!-- HEADER -->
+  <header class="text-white" style="background-color: lab(28.17% 22.94 -26.83);">
+    <div class="text-center">
+      <img src="img/Logo.jpg" alt="Logo" class="img-fluid" style="width: 60%;">
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="img/LogoMini.jpg" alt="Logo Mini" style="height:40px;" class="me-2">
+        Tutorial Bootstrap
+      </a>
+      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="index.html" id="menu1" role="button" aria-expanded="false">Inicio</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu2" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tutoriales</a>
+            <ul class="dropdown-menu" aria-labelledby="menu2">
+              <li><a class="dropdown-item" href="badges.html">Badges</a></li>
+              <li><a class="dropdown-item" href="button.html">Buttons</a></li>
+              <li><a class="dropdown-item" href="cards.html">Cards</a></li>
+              <li><a class="dropdown-item" href="collapse.html">Collapse</a></li>
+              <li><a class="dropdown-item" href="containers.html">Containers</a></li>
+              <li><a class="dropdown-item" href="forms.html">Forms</a></li>
+              <li><a class="dropdown-item" href="images.html">Images</a></li>
+              <li><a class="dropdown-item" href="list_group.html">ListGroups</a></li>
+              <li><a class="dropdown-item" href="modals.html">Modals</a></li>
+              <li><a class="dropdown-item" href="navbar.html">NavBars</a></li>
+              <li><a class="dropdown-item" href="progress.html">Progess</a></li>
+              <li><a class="dropdown-item" href="tables.html">Tables</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="creditos.html" id="menu4" role="button"  aria-expanded="false">Créditos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="my-5">
+    <div class="container">
+      <div id="welcomeMsg" class="alert alert-info alert-dismissible fade show text-center shadow">
+        <h4 class="alert-heading">¡Bienvenido al tutorial de Buttons!</h4>
+        <p>Aprende cómo usar los <strong>botones</strong> de Bootstrap con todos sus estilos, tamaños y variaciones.</p>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12 col-md-8 offset-md-2">
+
+      <!-- SECCIÓN DE BUTTONS -->
+      <section id="buttons" class="mb-5">
+        <h2 class="text-center mb-4">Buttons en Bootstrap</h2>
+        <p class="lead text-center">Bootstrap ofrece botones predefinidos con estilos, colores, tamaños y variantes para usarlos de manera rápida y consistente.</p>
+
+        <!-- BOTONES BÁSICOS -->
+        <h4>Botones básicos</h4>
+        <p>Bootstrap tiene clases predefinidas para cada tipo de botón:</p>
+        <div class="mb-4">
+          <button type="button" class="btn btn-primary me-2">Primario</button>
+          <button type="button" class="btn btn-secondary me-2">Secundario</button>
+          <button type="button" class="btn btn-success me-2">Éxito</button>
+          <button type="button" class="btn btn-danger me-2">Peligro</button>
+          <button type="button" class="btn btn-warning me-2 text-dark">Advertencia</button>
+          <button type="button" class="btn btn-info me-2 text-dark">Información</button>
+          <button type="button" class="btn btn-light me-2 text-dark">Claro</button>
+          <button type="button" class="btn btn-dark me-2">Oscuro</button>
+        </div>
+
+        <!-- BOTONES DE TAMAÑOS -->
+        <h4>Botones con diferentes tamaños</h4>
+        <p>Bootstrap permite cambiar el tamaño de los botones:</p>
+        <div class="mb-4">
+          <button type="button" class="btn btn-primary btn-lg me-2">Grande</button>
+          <button type="button" class="btn btn-primary btn-md me-2">Mediano</button>
+          <button type="button" class="btn btn-primary btn-sm me-2">Pequeño</button>
+        </div>
+
+        <!-- BOTONES BLOQUE -->
+        <h4>Botones de ancho completo</h4>
+        <p>Se puede usar <code>btn-block</code> (en Bootstrap 4) o <code>w-100</code> para ancho completo:</p>
+        <div class="mb-4">
+          <button type="button" class="btn btn-success w-100">Botón ancho completo</button>
+        </div>
+
+        <!-- BOTONES CON ICONOS Y BADGES -->
+        <h4>Botones con iconos y badges</h4>
+        <p>Puedes combinar botones con <strong>badges</strong> o iconos:</p>
+        <div class="mb-4">
+          <button type="button" class="btn btn-primary position-relative me-2">
+            Mensajes
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+              5
+              <span class="visually-hidden">mensajes nuevos</span>
+            </span>
+          </button>
+
+          <button type="button" class="btn btn-warning position-relative me-2">
+            Alertas
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark">
+              3
+              <span class="visually-hidden">alertas nuevas</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- BOTONES ACTIVOS Y DESHABILITADOS -->
+        <h4>Botones activos y deshabilitados</h4>
+        <div class="mb-4">
+          <button type="button" class="btn btn-primary active me-2">Activo</button>
+          <button type="button" class="btn btn-secondary" disabled>Deshabilitado</button>
+        </div>
+
+        <!-- RESUMEN -->
+        <h4>Resumen</h4>
+        <ul>
+          <li>Usa <code>btn</code> + <code>btn-color</code> para crear botones.</li>
+          <li>Agrega <code>btn-lg</code>, <code>btn-md</code>, <code>btn-sm</code> para tamaños.</li>
+          <li>Combina botones con <code>position-relative</code> y badges para notificaciones.</li>
+          <li>Usa <code>disabled</code> o <code>active</code> para estados especiales.</li>
+        </ul>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white py-4">
+    <div class="text-center">
+      <p class="mb-0">© Tutorial Bootstrap. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
+<script src="js/bootstrap.bundle.min.js"></script>

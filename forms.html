@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutorial Bootstrap - Forms</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="m-0 p-0">
+
+<div class="container-fluid p-0">
+
+  <!-- HEADER -->
+  <header class="text-white" style="background-color: lab(28.17% 22.94 -26.83);">
+    <div class="text-center">
+      <img src="img/Logo.jpg" alt="Logo" class="img-fluid" style="width: 60%;">
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="img/LogoMini.jpg" alt="Logo Mini" style="height:40px;" class="me-2">
+        Tutorial Bootstrap
+      </a>
+      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="index.html" id="menu1" role="button" aria-expanded="false">Inicio</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu2" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tutoriales</a>
+            <ul class="dropdown-menu" aria-labelledby="menu2">
+              <li><a class="dropdown-item" href="badges.html">Badges</a></li>
+              <li><a class="dropdown-item" href="button.html">Buttons</a></li>
+              <li><a class="dropdown-item" href="cards.html">Cards</a></li>
+              <li><a class="dropdown-item" href="collapse.html">Collapse</a></li>
+              <li><a class="dropdown-item" href="containers.html">Containers</a></li>
+              <li><a class="dropdown-item" href="forms.html">Forms</a></li>
+              <li><a class="dropdown-item" href="images.html">Images</a></li>
+              <li><a class="dropdown-item" href="list_group.html">ListGroups</a></li>
+              <li><a class="dropdown-item" href="modals.html">Modals</a></li>
+              <li><a class="dropdown-item" href="navbar.html">NavBars</a></li>
+              <li><a class="dropdown-item" href="progress.html">Progess</a></li>
+              <li><a class="dropdown-item" href="tables.html">Tables</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="creditos.html" id="menu4" role="button"  aria-expanded="false">Créditos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="my-5">
+    <div class="container">
+      <div id="formsTutorial" class="alert alert-info alert-dismissible fade show text-center shadow">
+        <h4 class="alert-heading">¡Bienvenido al tutorial completo de Forms!</h4>
+        <p>Aprende a crear formularios completos y estilizados usando Bootstrap 5.</p>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12 col-md-10 offset-md-1">
+
+      <section id="forms" class="mb-5">
+        <h2 class="text-center mb-4">Forms en Bootstrap 5</h2>
+        <p class="lead text-center">Bootstrap proporciona clases para crear formularios estilizados, responsivos y con validación incorporada.</p>
+
+        <!-- FORMULARIO BÁSICO -->
+        <h4>Formulario básico</h4>
+        <form class="mb-5">
+          <div class="mb-3">
+            <label for="nombre" class="form-label">Nombre completo</label>
+            <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com">
+          </div>
+          <div class="mb-3">
+            <label for="mensaje" class="form-label">Mensaje</label>
+            <textarea class="form-control" id="mensaje" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+
+        <!-- CHECKBOXES Y RADIOS -->
+        <h4>Checkboxes y Radios</h4>
+        <form class="mb-5">
+          <div class="mb-3">
+            <label class="form-label">Selecciona tus intereses:</label>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="" id="check1">
+              <label class="form-check-label" for="check1">Deportes</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" value="" id="check2">
+              <label class="form-check-label" for="check2">Música</label>
+            </div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Género:</label>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="genero" id="radio1" value="masculino">
+              <label class="form-check-label" for="radio1">Masculino</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="genero" id="radio2" value="femenino">
+              <label class="form-check-label" for="radio2">Femenino</label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-secondary">Enviar</button>
+        </form>
+
+        <!-- SELECTS -->
+        <h4>Campo Select</h4>
+        <form class="mb-5">
+          <div class="mb-3">
+            <label for="pais" class="form-label">País</label>
+            <select class="form-select" id="pais">
+              <option selected>Selecciona un país</option>
+              <option value="1">España</option>
+              <option value="2">México</option>
+              <option value="3">Argentina</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="ciudades" class="form-label">Ciudades (múltiple)</label>
+            <select multiple class="form-select" id="ciudades">
+              <option value="1">Madrid</option>
+              <option value="2">Barcelona</option>
+              <option value="3">Valencia</option>
+              <option value="4">Sevilla</option>
+            </select>
+          </div>
+        </form>
+
+        <!-- SWITCHES -->
+        <h4>Switches</h4>
+        <form class="mb-5">
+          <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" id="switch1">
+            <label class="form-check-label" for="switch1">Activar notificaciones</label>
+          </div>
+        </form>
+
+        <!-- INPUTS CON RANGE -->
+        <h4>Input tipo rango</h4>
+        <form class="mb-5">
+          <label for="volumen" class="form-label">Volumen</label>
+          <input type="range" class="form-range" id="volumen" min="0" max="100">
+        </form>
+
+        <!-- INPUT FILE -->
+        <h4>Subir archivos</h4>
+        <form class="mb-5">
+          <div class="mb-3">
+            <label for="archivo" class="form-label">Selecciona un archivo</label>
+            <input class="form-control" type="file" id="archivo">
+          </div>
+        </form>
+
+        <!-- INPUT GROUPS -->
+        <h4>Grupos de inputs</h4>
+        <form class="mb-5">
+          <div class="input-group mb-3">
+            <span class="input-group-text" id="basic-addon1">@</span>
+            <input type="text" class="form-control" placeholder="Usuario" aria-label="Usuario" aria-describedby="basic-addon1">
+          </div>
+          <div class="input-group mb-3">
+            <input type="text" class="form-control" placeholder="Monto">
+            <span class="input-group-text">$</span>
+          </div>
+        </form>
+
+        <!-- FORMULARIO HORIZONTAL -->
+        <h4>Formulario horizontal</h4>
+        <form class="row g-3 mb-5">
+          <div class="col-md-6">
+            <label for="inputNombre" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="inputNombre">
+          </div>
+          <div class="col-md-6">
+            <label for="inputApellido" class="form-label">Apellido</label>
+            <input type="text" class="form-control" id="inputApellido">
+          </div>
+          <div class="col-12">
+            <label for="inputEmail" class="form-label">Correo</label>
+            <input type="email" class="form-control" id="inputEmail" placeholder="nombre@ejemplo.com">
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="gridCheck">
+              <label class="form-check-label" for="gridCheck">
+                Acepto términos y condiciones
+              </label>
+            </div>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </div>
+        </form>
+
+        <!-- FORMULARIO CON VALIDACIÓN -->
+        <h4>Formulario con validación en tiempo real</h4>
+        <form class="needs-validation mb-5" novalidate>
+          <div class="mb-3">
+            <label for="validNombre" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="validNombre" placeholder="Ingresa tu nombre" required>
+            <div class="invalid-feedback">El nombre es obligatorio.</div>
+            <div class="valid-feedback">¡Perfecto!</div>
+          </div>
+          <div class="mb-3">
+            <label for="validEmail" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="validEmail" placeholder="nombre@ejemplo.com" required>
+            <div class="invalid-feedback">Ingresa un correo válido.</div>
+            <div class="valid-feedback">¡Correo válido!</div>
+          </div>
+          <div class="mb-3">
+            <label for="validPassword" class="form-label">Contraseña</label>
+            <input type="password" class="form-control" id="validPassword" placeholder="Ingresa tu contraseña" required minlength="6">
+            <div class="invalid-feedback">La contraseña debe tener al menos 6 caracteres.</div>
+            <div class="valid-feedback">Contraseña válida.</div>
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="validCheck" required>
+            <label class="form-check-label" for="validCheck">Acepto los términos y condiciones</label>
+            <div class="invalid-feedback">Debes aceptar los términos.</div>
+          </div>
+          <button class="btn btn-success" type="submit">Enviar</button>
+        </form>
+
+        
+
+        <!-- RESUMEN -->
+        <h4>Resumen de clases importantes</h4>
+        <ul>
+          <li><code>.form-control</code>: inputs básicos, textareas y selects.</li>
+          <li><code>.form-check</code> y <code>.form-check-input</code>: checkboxes y radios.</li>
+          <li><code>.form-switch</code>: switch toggle.</li>
+          <li><code>.form-range</code>: sliders/rangos.</li>
+          <li><code>.input-group</code>: agrupar inputs con addons o botones.</li>
+          <li><code>.row / .col-*</code>: formularios horizontales y en columnas.</li>
+          <li>Validación con <code>.needs-validation</code> y <code>.was-validated</code>.</li>
+        </ul>
+
+      </section>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white py-4">
+    <div class="text-center">
+      <p class="mb-0">© Tutorial Bootstrap. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</div>
+
+
+</body>
+</html>
+<script>
+    (function () {
+      'use strict'
+      var forms = document.querySelectorAll('.needs-validation')
+      Array.prototype.slice.call(forms).forEach(function (form) {
+        form.addEventListener('submit', function (event) {
+          if (!form.checkValidity()) {
+            event.preventDefault()
+            event.stopPropagation()
+          }
+          form.classList.add('was-validated')
+        }, false)
+      })
+    })()
+</script>
+<script src="js/bootstrap.bundle.min.js"></script>

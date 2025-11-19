@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutorial Bootstrap - Modals</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="m-0 p-0">
+
+<div class="container-fluid p-0">
+
+  <!-- HEADER -->
+  <header class="text-white" style="background-color: lab(28.17% 22.94 -26.83);">
+    <div class="text-center">
+      <img src="img/Logo.jpg" alt="Logo" class="img-fluid" style="width: 60%;">
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="img/LogoMini.jpg" alt="Logo Mini" style="height:40px;" class="me-2">
+        Tutorial Bootstrap
+      </a>
+      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="index.html" id="menu1" role="button" aria-expanded="false">Inicio</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu2" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tutoriales</a>
+            <ul class="dropdown-menu" aria-labelledby="menu2">
+              <li><a class="dropdown-item" href="badges.html">Badges</a></li>
+              <li><a class="dropdown-item" href="button.html">Buttons</a></li>
+              <li><a class="dropdown-item" href="cards.html">Cards</a></li>
+              <li><a class="dropdown-item" href="collapse.html">Collapse</a></li>
+              <li><a class="dropdown-item" href="containers.html">Containers</a></li>
+              <li><a class="dropdown-item" href="forms.html">Forms</a></li>
+              <li><a class="dropdown-item" href="images.html">Images</a></li>
+              <li><a class="dropdown-item" href="list_group.html">ListGroups</a></li>
+              <li><a class="dropdown-item" href="modals.html">Modals</a></li>
+              <li><a class="dropdown-item" href="navbar.html">NavBars</a></li>
+              <li><a class="dropdown-item" href="progress.html">Progess</a></li>
+              <li><a class="dropdown-item" href="tables.html">Tables</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="creditos.html" id="menu4" role="button"  aria-expanded="false">Créditos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="my-5">
+    <div class="container">
+      <div id="welcomeMsg" class="alert alert-info alert-dismissible fade show text-center shadow">
+        <h4 class="alert-heading">¡Bienvenido al tutorial de Modals!</h4>
+        <p>Aprende cómo crear ventanas emergentes interactivas usando Bootstrap.</p>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12 col-md-8 offset-md-2">
+
+      <!-- SECCIÓN DE MODALS -->
+      <section id="modals" class="mb-5">
+        <h2 class="text-center mb-4">Modals en Bootstrap</h2>
+        <p class="lead text-center">Los <strong>modals</strong> son ventanas emergentes que permiten mostrar contenido adicional sin abandonar la página.</p>
+
+        <!-- MODAL BÁSICO -->
+        <h4>Modal básico</h4>
+        <button type="button" class="btn btn-primary mb-3" data-bs-toggle="modal" data-bs-target="#basicModal">
+          Abrir Modal
+        </button>
+
+        <div class="modal fade" id="basicModal" tabindex="-1" aria-labelledby="basicModalLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title" id="basicModalLabel">Modal de ejemplo</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+              </div>
+              <div class="modal-body">
+                Este es un modal básico en Bootstrap. Puedes colocar texto, imágenes, formularios y más.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                <button type="button" class="btn btn-primary">Guardar cambios</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODAL CON FORMULARIO -->
+        <h4>Modal con formulario</h4>
+        <button type="button" class="btn btn-success mb-3" data-bs-toggle="modal" data-bs-target="#formModal">
+          Abrir Formulario
+        </button>
+
+        
+
+        <!-- RESUMEN -->
+        <h4>Resumen</h4>
+        <ul>
+          <li>Usa <code>data-bs-toggle="modal"</code> y <code>data-bs-target="#idModal"</code> en botones o enlaces.</li>
+          <li>El contenido del modal se coloca dentro de <code>.modal-content</code> con <code>.modal-header</code>, <code>.modal-body</code> y <code>.modal-footer</code>.</li>
+          <li>Puedes incluir formularios, imágenes o cualquier otro elemento dentro del modal.</li>
+          <li>El modal se cierra automáticamente usando <code>data-bs-dismiss="modal"</code> en botones.</li>
+        </ul>
+
+      </section>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white py-4">
+    <div class="text-center">
+      <p class="mb-0">© Tutorial Bootstrap. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+
+<!-- VALIDACIÓN DEL FORMULARIO -->
+<script>
+(function () {
+  'use strict';
+  var forms = document.querySelectorAll('.needs-validation');
+  Array.prototype.slice.call(forms).forEach(function(form) {
+    form.addEventListener('submit', function(event) {
+      if (!form.checkValidity()) {
+        event.preventDefault();
+        event.stopPropagation();
+      }
+      form.classList.add('was-validated');
+    }, false);
+  });
+})();
+</script>
+
+<div class="modal fade" id="formModal" tabindex="-1" aria-labelledby="formModalLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title" id="formModalLabel">Formulario en Modal</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+              </div>
+              <div class="modal-body">
+                <!-- FORMULARIO DENTRO DEL MODAL -->
+                <form id="modalForm" class="needs-validation" novalidate>
+                  <div class="mb-3">
+                    <label for="modalNombre" class="form-label">Nombre</label>
+                    <input type="text" class="form-control" id="modalNombre" placeholder="Ingresa tu nombre" required>
+                    <div class="invalid-feedback">El nombre es obligatorio.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="modalEmail" class="form-label">Correo electrónico</label>
+                    <input type="email" class="form-control" id="modalEmail" placeholder="nombre@ejemplo.com" required>
+                    <div class="invalid-feedback">Ingresa un correo válido.</div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="modalMensaje" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="modalMensaje" rows="3" required></textarea>
+                    <div class="invalid-feedback">El mensaje es obligatorio.</div>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="submit" class="btn btn-success">Enviar</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>

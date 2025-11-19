@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutorial Bootstrap - Imágenes</title>
+<link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body class="m-0 p-0">
+
+<div class="container-fluid p-0">
+
+  <!-- HEADER -->
+  <header class="text-white" style="background-color: lab(28.17% 22.94 -26.83);">
+    <div class="text-center">
+      <img src="img/Logo.jpg" alt="Logo" class="img-fluid" style="width: 60%;">
+    </div>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="img/LogoMini.jpg" alt="Logo Mini" style="height:40px;" class="me-2">
+        Tutorial Bootstrap
+      </a>
+      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="index.html" id="menu1" role="button" aria-expanded="false">Inicio</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu2" role="button" data-bs-toggle="dropdown" aria-expanded="false">Tutoriales</a>
+            <ul class="dropdown-menu" aria-labelledby="menu2">
+              <li><a class="dropdown-item" href="badges.html">Badges</a></li>
+              <li><a class="dropdown-item" href="button.html">Buttons</a></li>
+              <li><a class="dropdown-item" href="cards.html">Cards</a></li>
+              <li><a class="dropdown-item" href="collapse.html">Collapse</a></li>
+              <li><a class="dropdown-item" href="containers.html">Containers</a></li>
+              <li><a class="dropdown-item" href="forms.html">Forms</a></li>
+              <li><a class="dropdown-item" href="images.html">Images</a></li>
+              <li><a class="dropdown-item" href="list_group.html">ListGroups</a></li>
+              <li><a class="dropdown-item" href="modals.html">Modals</a></li>
+              <li><a class="dropdown-item" href="navbar.html">NavBars</a></li>
+              <li><a class="dropdown-item" href="progress.html">Progess</a></li>
+              <li><a class="dropdown-item" href="tables.html">Tables</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link " href="creditos.html" id="menu4" role="button"  aria-expanded="false">Créditos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="my-5">
+    <div class="container">
+      <div id="welcomeMsg" class="alert alert-info alert-dismissible fade show text-center shadow">
+        <h4 class="alert-heading">¡Bienvenido al tutorial de imágenes!</h4>
+        <p>Aprende cómo usar imágenes de manera responsive y estilizada con Bootstrap.</p>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12 col-md-8 offset-md-2">
+
+      <!-- SECCIÓN DE IMÁGENES -->
+      <section id="imagenes" class="mb-5">
+        <h2 class="text-center mb-4">Imágenes en Bootstrap</h2>
+        <p class="lead text-center">Bootstrap ofrece clases para que tus imágenes sean responsivas, redondeadas y estilizadas fácilmente.</p>
+
+        <!-- IMAGEN RESPONSIVA -->
+        <h4>Imagen responsiva</h4>
+        <p>Usa <code>.img-fluid</code> para que la imagen se ajuste al ancho del contenedor:</p>
+        <img src="img/Logo Amd.png" class="img-fluid mb-4" alt="Imagen responsiva">
+
+        <!-- IMAGEN REDONDEADA -->
+        <h4>Imagen redondeada</h4>
+        <p>Usa <code>.rounded</code> o <code>.rounded-circle</code> para bordes redondeados:</p>
+        <img src="img/Edificios.jpg" class="img-fluid rounded mb-3 me-2" style="width:150px;" alt="Imagen redondeada">
+        <img src="img/Delfines.jpg" class="img-fluid rounded-circle mb-3" style="width:150px;" alt="Imagen circular">
+
+        <!-- FIGURA CON CAPTION -->
+        <h4>Figura con caption</h4>
+        <figure class="figure mb-4">
+          <img src="img/compara_modelos.webp" class="figure-img img-fluid rounded" alt="Figura ejemplo">
+          <figcaption class="figure-caption text-center">Ejemplo de figura con caption.</figcaption>
+        </figure>
+
+        <!-- IMAGEN COMO BACKGROUND / OVERLAY -->
+        <h4>Imagen con overlay</h4>
+        <div class="card bg-dark text-white mb-4">
+          <img src="img/negro.png" class="card-img" alt="Imagen overlay">
+          <div class="card-img-overlay d-flex align-items-center justify-content-center">
+            <h5 class="card-title text-center">Texto sobre la imagen</h5>
+          </div>
+        </div>
+
+        <!-- RESUMEN -->
+        <h4>Resumen</h4>
+        <ul>
+          <li><code>.img-fluid</code>: hace que la imagen se ajuste al contenedor.</li>
+          <li><code>.rounded</code> y <code>.rounded-circle</code>: bordes redondeados.</li>
+          <li><code>figure</code> y <code>figcaption</code>: para leyendas de imágenes.</li>
+          <li>Se puede usar <code>card-img-overlay</code> para mostrar contenido sobre imágenes.</li>
+        </ul>
+
+      </section>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white py-4">
+    <div class="text-center">
+      <p class="mb-0">© Tutorial Bootstrap. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
+<script src="js/bootstrap.bundle.min.js"></script>
